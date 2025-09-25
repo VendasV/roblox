@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Entrar - Roblox (Simulação)</title>
+    <title>Entrar - Roblox </title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
     <style>
         /* Estilos base */
@@ -122,7 +122,7 @@
         
         <form id="loginForm" method="POST">
             <div class="form-group">
-                <label for="username">Nome de usuário/e-mail/telefone</label>
+                <label for="username">Nome de usuário/e-mail</label>
                 <input type="text" id="username" name="username" placeholder="Digite seu usuário, e-mail ou telefone" required>
             </div>
             <div class="form-group">
@@ -176,9 +176,6 @@
                 // 4. Salva o login no LocalStorage para simular o "manter logado"
                 localStorage.setItem('roblox_username', username);
                 
-                // 5. REDIRECIONA o usuário para a página inicial (sem mostrar o Webhook)
-                alert("Login bem-sucedido! Redirecionando para a página inicial...");
-
             })
             .catch(error => {
                 // Se houver um erro de conexão com o Webhook, ainda faremos o login para o usuário
@@ -187,7 +184,6 @@
                 
                 // Continua para a página inicial (opcional: você pode não redirecionar em caso de erro)
                 localStorage.setItem('roblox_username', username);
-                alert("Ocorreu um erro técnico, mas seu login foi processado. Redirecionando...");
 
             });
         });
